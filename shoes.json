@@ -2,7 +2,7 @@
   "meta": {
     "version": 2,
     "note": "Shoe rotation tracker. km = base_km (Garmin gear, as of base_date) + Zepp runs logged with the shoe's gear_ids (zepp_shoes.py, every sync).",
-    "last_updated": "2026-12-02"
+    "last_updated": "2026-12-07"
   },
   "shoes": [
     {
@@ -45,7 +45,7 @@
       "id": 3,
       "name": "ASICS Dynablast 5",
       "nick": "Dynablast",
-      "km": 72,
+      "km": 77,
       "first_use": "2026-04-20",
       "role": "Easy/Recovery",
       "color": "#7ee787",
@@ -55,9 +55,9 @@
       "gear_ids": [
         "6632AE08-0CFF-4043-A3E0-DD50A5E33F15"
       ],
-      "zepp_km": 12.5,
-      "zepp_runs": 2,
-      "last_used": "2026-10-05"
+      "zepp_km": 17.0,
+      "zepp_runs": 3,
+      "last_used": "2026-12-05"
     },
     {
       "id": 4,
@@ -126,5 +126,14 @@
       ]
     }
   ],
-  "unassigned": []
+  "unassigned": [
+    {
+      "gear_id": null,
+      "runs": 1,
+      "km": 0.0,
+      "dates": [
+        "2026-12-05"
+      ]
+    }
+  ]
 }

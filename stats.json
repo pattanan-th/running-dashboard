@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-02",
+    "generated": "2026-12-07",
     "source": "Garmin archive + Zepp",
     "split_rankings_source": "Garmin archive + Zepp recorded distance",
     "zones_source": "Garmin archive",
@@ -1385,6 +1385,24 @@
       "gain": 2.9,
       "source": "zepp",
       "id": "zepp:1795860383"
+    },
+    {
+      "d": "2026-12-05",
+      "km": 0.039,
+      "min": 6.05,
+      "cal": 58,
+      "gain": 0,
+      "source": "zepp",
+      "id": "zepp:1796425837"
+    },
+    {
+      "d": "2026-12-05",
+      "km": 4.575,
+      "min": 61.67,
+      "cal": 515,
+      "gain": 34.47,
+      "source": "zepp",
+      "id": "zepp:1796427019"
     }
   ],
   "rankings": {
@@ -2404,6 +2422,16 @@
         "name": "Si Racha Running",
         "pace": "8:10",
         "source": "garmin"
+      },
+      {
+        "time": "8:12",
+        "seconds": 491.859649122807,
+        "pace": "8:12",
+        "date": "2026-12-05",
+        "name": "Run",
+        "source": "zepp",
+        "id": "zepp:1796427019",
+        "method": "recorded_distance_elapsed_interpolated"
       },
       {
         "time": "8:12",
@@ -3653,6 +3681,16 @@
         "name": "Si Racha Running",
         "pace": "8:46",
         "source": "garmin"
+      },
+      {
+        "time": "14:07",
+        "seconds": 847.3069306930693,
+        "pace": "8:47",
+        "date": "2026-12-05",
+        "name": "Run",
+        "source": "zepp",
+        "id": "zepp:1796427019",
+        "method": "recorded_distance_elapsed_interpolated"
       },
       {
         "time": "14:26",
@@ -6084,6 +6122,13 @@
         "source": "zepp"
       },
       {
+        "time": "4.6 km",
+        "pace": "13:29",
+        "date": "2026-12-05",
+        "name": "Run",
+        "source": "zepp"
+      },
+      {
         "time": "4.5 km",
         "pace": "9:13",
         "date": "2026-05-22",
@@ -6306,15 +6351,22 @@
         "pace": "10:10",
         "date": "2025-10-05",
         "name": "Si Racha Running"
+      },
+      {
+        "time": "0.0 km",
+        "pace": "2:36:59",
+        "date": "2026-12-05",
+        "name": "Run",
+        "source": "zepp"
       }
     ]
   },
   "lifetime": {
-    "runs": 183,
-    "km": 1332.03,
-    "hours": 205.62,
-    "calories": 107081.0,
-    "elevation_m": 25287.39,
+    "runs": 185,
+    "km": 1336.64,
+    "hours": 206.75,
+    "calories": 107654.0,
+    "elevation_m": 25321.86,
     "since": "2023-05-04"
   },
   "zones_sec": [
@@ -6341,9 +6393,9 @@
       "hours": 40.34
     },
     "2026": {
-      "runs": 117,
-      "km": 1002.3,
-      "hours": 148.32
+      "runs": 119,
+      "km": 1006.92,
+      "hours": 149.45
     }
   },
   "by_month": {
@@ -6369,7 +6421,8 @@
     "2026-08": 96.01,
     "2026-09": 120.59,
     "2026-10": 116.11,
-    "2026-11": 47.2
+    "2026-11": 47.2,
+    "2026-12": 4.61
   },
   "best": {
     "fastest_1km": "4:53",
@@ -7542,6 +7595,14 @@
         "id": "zepp:1788654041"
       },
       {
+        "distance_m": 626.25,
+        "pace": "7:59",
+        "date": "2026-12-05",
+        "name": "Run",
+        "source": "zepp",
+        "id": "zepp:1796427019"
+      },
+      {
         "distance_m": 623.5533040364584,
         "pace": "8:01",
         "date": "2026-05-09",
@@ -7788,6 +7849,14 @@
         "name": "Pluak Daeng Running",
         "source": "garmin",
         "id": "garmin:14744503551"
+      },
+      {
+        "distance_m": 31.38,
+        "pace": "2:39:20",
+        "date": "2026-12-05",
+        "name": "Run",
+        "source": "zepp",
+        "id": "zepp:1796425837"
       }
     ],
     "10 min": [
@@ -8902,6 +8971,14 @@
         "name": "Run",
         "source": "zepp",
         "id": "zepp:1788654041"
+      },
+      {
+        "distance_m": 1219.83,
+        "pace": "8:12",
+        "date": "2026-12-05",
+        "name": "Run",
+        "source": "zepp",
+        "id": "zepp:1796427019"
       },
       {
         "distance_m": 1215.3233642578125,
@@ -10306,6 +10383,14 @@
         "id": "garmin:23482051434"
       },
       {
+        "distance_m": 2177.52,
+        "pace": "9:11",
+        "date": "2026-12-05",
+        "name": "Run",
+        "source": "zepp",
+        "id": "zepp:1796427019"
+      },
+      {
         "distance_m": 2156.659912109375,
         "pace": "9:16",
         "date": "2025-07-12",
@@ -11684,6 +11769,14 @@
         "id": "garmin:11127828703"
       },
       {
+        "distance_m": 2309.09,
+        "pace": "13:00",
+        "date": "2026-12-05",
+        "name": "Run",
+        "source": "zepp",
+        "id": "zepp:1796427019"
+      },
+      {
         "distance_m": 2193.9861450195312,
         "pace": "13:40",
         "date": "2025-10-05",
@@ -12228,6 +12321,14 @@
         "name": "Nakhon Ratchasima Running",
         "source": "garmin",
         "id": "garmin:11093215574"
+      },
+      {
+        "distance_m": 4389.38,
+        "pace": "13:40",
+        "date": "2026-12-05",
+        "name": "Run",
+        "source": "zepp",
+        "id": "zepp:1796427019"
       },
       {
         "distance_m": 4243.5623779296875,
@@ -13304,6 +13405,16 @@
         "source": "garmin"
       },
       {
+        "duration_seconds": 3700,
+        "time": "1:01:40",
+        "distance_m": 4575.0,
+        "pace": "13:29",
+        "date": "2026-12-05",
+        "name": "Run",
+        "source": "zepp",
+        "id": "zepp:1796427019"
+      },
+      {
         "duration_seconds": 3618.0,
         "time": "1:00:18",
         "distance_m": 3670.0,
@@ -14288,6 +14399,16 @@
         "date": "2026-01-17",
         "name": "Run",
         "source": "garmin"
+      },
+      {
+        "duration_seconds": 363,
+        "time": "6:03",
+        "distance_m": 39.0,
+        "pace": "2:36:59",
+        "date": "2026-12-05",
+        "name": "Run",
+        "source": "zepp",
+        "id": "zepp:1796425837"
       },
       {
         "duration_seconds": 306.0,

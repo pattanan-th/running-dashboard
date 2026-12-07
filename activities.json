@@ -1040,6 +1040,63 @@
   ],
   "easy_runs": [
     {
+      "id": "zepp:1796425837",
+      "source": "zepp",
+      "date": "2026-12-05",
+      "start_time": "2026-12-04T23:10:37+00:00",
+      "name": "Run",
+      "workout_type": "run",
+      "wk": null,
+      "dist": 0.039,
+      "time": "6:03",
+      "duration_seconds": 363,
+      "pace": "2:36:59",
+      "hr_avg": 138,
+      "hr_max": 161,
+      "cad": 129.0,
+      "stride": 0.04,
+      "ascent": 0.0,
+      "calories": 58,
+      "walk_pct": null,
+      "note": "Run · 0.04 km · 6:03 · HR เฉลี่ย 138 / สูงสุด 161 bpm. ค่ารวมไม่บอกความหนักของแต่ละช่วง; ยังไม่ยืนยันว่าเป็น Easy หรือ Tempo. HR เฉลี่ยไม่ใช่เวลาที่อยู่แต่ละ Zone; walk% ยังไม่มีข้อมูลที่ยืนยันหน่วยได้.",
+      "best_efforts": {},
+      "best_time_efforts": {
+        "5 min": 31.38
+      }
+    },
+    {
+      "id": "zepp:1796427019",
+      "source": "zepp",
+      "date": "2026-12-05",
+      "start_time": "2026-12-04T23:30:19+00:00",
+      "name": "Run",
+      "workout_type": "run",
+      "wk": null,
+      "dist": 4.575,
+      "time": "1:01:40",
+      "duration_seconds": 3700,
+      "pace": "13:29",
+      "hr_avg": 124,
+      "hr_max": 175,
+      "cad": 98.0,
+      "stride": 0.75,
+      "ascent": 34.47,
+      "calories": 515,
+      "walk_pct": null,
+      "note": "Run · 4.58 km · 1:01:40 · HR เฉลี่ย 124 / สูงสุด 175 bpm. ค่ารวมไม่บอกความหนักของแต่ละช่วง; ยังไม่ยืนยันว่าเป็น Easy หรือ Tempo. HR เฉลี่ยไม่ใช่เวลาที่อยู่แต่ละ Zone; walk% ยังไม่มีข้อมูลที่ยืนยันหน่วยได้.",
+      "best_efforts": {
+        "1 km": 491.859649122807,
+        "1 mile": 847.3069306930693
+      },
+      "best_time_efforts": {
+        "5 min": 626.25,
+        "10 min": 1219.83,
+        "20 min": 2177.52,
+        "30 min": 2309.09,
+        "60 min": 4389.38
+      }
+    },
+    {
       "id": "zepp:1795860383",
       "source": "zepp",
       "date": "2026-11-28",
