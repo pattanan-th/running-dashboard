@@ -25259,22 +25259,6 @@
           "value": 332.0,
           "unit": "load"
         },
-        "resting_hr": {
-          "value": 58.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 3996.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 157.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 2600.0,
-          "unit": "m"
-        },
         "stress": {
           "value": 44.0,
           "unit": "score"
@@ -25382,6 +25366,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "resting_hr": {
+          "value": 58.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 3996.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 157.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 2600.0,
+          "unit": "m"
         },
         "active_minutes": {
           "value": 1.0,
@@ -25494,22 +25494,6 @@
           "value": 332.0,
           "unit": "load"
         },
-        "resting_hr": {
-          "value": 55.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 2656.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 114.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 1772.0,
-          "unit": "m"
-        },
         "stress": {
           "value": 45.0,
           "unit": "score"
@@ -25617,6 +25601,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "resting_hr": {
+          "value": 55.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 2656.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 114.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 1772.0,
+          "unit": "m"
         },
         "active_minutes": {
           "value": 0.0,
@@ -25729,22 +25729,6 @@
           "value": 264.0,
           "unit": "load"
         },
-        "resting_hr": {
-          "value": 58.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 2139.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 139.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 1392.0,
-          "unit": "m"
-        },
         "stress": {
           "value": 45.0,
           "unit": "score"
@@ -25853,6 +25837,22 @@
           "value": 154.0,
           "unit": "bpm"
         },
+        "resting_hr": {
+          "value": 58.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 2139.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 139.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 1392.0,
+          "unit": "m"
+        },
         "active_minutes": {
           "value": 0.0,
           "unit": "min"
@@ -25959,22 +25959,6 @@
         "sleep_rhr": {
           "value": 62.0,
           "unit": "bpm"
-        },
-        "resting_hr": {
-          "value": 59.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 7875.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 348.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 5157.0,
-          "unit": "m"
         },
         "training_load": {
           "value": 265.0,
@@ -26088,6 +26072,22 @@
           "value": 154.0,
           "unit": "bpm"
         },
+        "resting_hr": {
+          "value": 59.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 7875.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 348.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 5157.0,
+          "unit": "m"
+        },
         "active_minutes": {
           "value": 6.0,
           "unit": "min"
@@ -26199,22 +26199,6 @@
           "value": 29.0,
           "unit": "load"
         },
-        "resting_hr": {
-          "value": 62.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 14040.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 1006.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 10024.0,
-          "unit": "m"
-        },
         "stress": {
           "value": 44.0,
           "unit": "score"
@@ -26322,6 +26306,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "resting_hr": {
+          "value": 62.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 14040.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 1006.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 10024.0,
+          "unit": "m"
         },
         "active_minutes": {
           "value": 51.0,
@@ -26434,22 +26434,6 @@
           "value": 29.0,
           "unit": "load"
         },
-        "resting_hr": {
-          "value": 62.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 2964.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 121.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 1947.0,
-          "unit": "m"
-        },
         "stress": {
           "value": 44.0,
           "unit": "score"
@@ -26557,6 +26541,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "resting_hr": {
+          "value": 62.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 2964.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 121.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 1947.0,
+          "unit": "m"
         },
         "active_minutes": {
           "value": 0.0,
@@ -26669,22 +26669,6 @@
           "value": 29.0,
           "unit": "load"
         },
-        "resting_hr": {
-          "value": 62.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 2616.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 199.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 1698.0,
-          "unit": "m"
-        },
         "stress": {
           "value": 46.0,
           "unit": "score"
@@ -26792,6 +26776,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "resting_hr": {
+          "value": 62.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 2616.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 199.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 1698.0,
+          "unit": "m"
         },
         "active_minutes": {
           "value": 0.0,
@@ -27139,22 +27139,6 @@
           "value": 29.0,
           "unit": "load"
         },
-        "resting_hr": {
-          "value": 62.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 6038.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 227.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 3986.0,
-          "unit": "m"
-        },
         "stress": {
           "value": 48.0,
           "unit": "score"
@@ -27262,6 +27246,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "resting_hr": {
+          "value": 62.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 6038.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 227.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 3986.0,
+          "unit": "m"
         },
         "active_minutes": {
           "value": 0.0,
@@ -27374,22 +27374,6 @@
           "value": 29.0,
           "unit": "load"
         },
-        "resting_hr": {
-          "value": 57.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 3914.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 191.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 2578.0,
-          "unit": "m"
-        },
         "stress": {
           "value": 51.0,
           "unit": "score"
@@ -27498,6 +27482,22 @@
           "value": 154.0,
           "unit": "bpm"
         },
+        "resting_hr": {
+          "value": 57.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 3914.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 191.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 2578.0,
+          "unit": "m"
+        },
         "active_minutes": {
           "value": 0.0,
           "unit": "min"
@@ -27553,22 +27553,6 @@
         "count": 8560.0
       },
       "metrics": {
-        "resting_hr": {
-          "value": 65.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 8560.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 388.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 5532.0,
-          "unit": "m"
-        },
         "training_load": {
           "value": 29.0,
           "unit": "load"
@@ -27681,6 +27665,22 @@
           "value": 154.0,
           "unit": "bpm"
         },
+        "resting_hr": {
+          "value": 65.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 8560.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 388.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 5532.0,
+          "unit": "m"
+        },
         "active_minutes": {
           "value": 55.0,
           "unit": "min"
@@ -27792,22 +27792,6 @@
           "value": 0.0,
           "unit": "load"
         },
-        "resting_hr": {
-          "value": 63.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 4468.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 212.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 2882.0,
-          "unit": "m"
-        },
         "stress": {
           "value": 45.0,
           "unit": "score"
@@ -27916,6 +27900,22 @@
           "value": 154.0,
           "unit": "bpm"
         },
+        "resting_hr": {
+          "value": 63.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 4468.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 212.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 2882.0,
+          "unit": "m"
+        },
         "active_minutes": {
           "value": 10.0,
           "unit": "min"
@@ -28022,22 +28022,6 @@
         "training_load": {
           "value": 0.0,
           "unit": "load"
-        },
-        "resting_hr": {
-          "value": 61.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 4436.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 243.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 2884.0,
-          "unit": "m"
         },
         "stress": {
           "value": 47.0,
@@ -28146,6 +28130,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "resting_hr": {
+          "value": 61.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 4436.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 243.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 2884.0,
+          "unit": "m"
         },
         "active_minutes": {
           "value": 19.0,
@@ -28258,22 +28258,6 @@
           "value": 0.0,
           "unit": "load"
         },
-        "resting_hr": {
-          "value": 63.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 4043.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 177.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 2617.0,
-          "unit": "m"
-        },
         "stress": {
           "value": 46.0,
           "unit": "score"
@@ -28381,6 +28365,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "resting_hr": {
+          "value": 63.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 4043.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 177.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 2617.0,
+          "unit": "m"
         },
         "active_minutes": {
           "value": 0.0,
@@ -28724,22 +28724,6 @@
           "value": 0.0,
           "unit": "load"
         },
-        "resting_hr": {
-          "value": 56.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 4373.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 209.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 2849.0,
-          "unit": "m"
-        },
         "stress": {
           "value": 50.0,
           "unit": "score"
@@ -28848,6 +28832,22 @@
           "value": 154.0,
           "unit": "bpm"
         },
+        "resting_hr": {
+          "value": 56.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 4373.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 209.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 2849.0,
+          "unit": "m"
+        },
         "active_minutes": {
           "value": 0.0,
           "unit": "min"
@@ -28902,22 +28902,6 @@
         "training_load": {
           "value": 0.0,
           "unit": "load"
-        },
-        "resting_hr": {
-          "value": 52.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 3067.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 168.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 1974.0,
-          "unit": "m"
         },
         "stress": {
           "value": 42.0,
@@ -29027,6 +29011,22 @@
           "value": 154.0,
           "unit": "bpm"
         },
+        "resting_hr": {
+          "value": 52.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 3067.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 168.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 1974.0,
+          "unit": "m"
+        },
         "active_minutes": {
           "value": 2.0,
           "unit": "min"
@@ -29133,22 +29133,6 @@
         "sleep_rhr": {
           "value": 57.0,
           "unit": "bpm"
-        },
-        "resting_hr": {
-          "value": 57.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 12819.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 730.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 9752.0,
-          "unit": "m"
         },
         "training_load": {
           "value": 32.0,
@@ -29266,6 +29250,22 @@
           "value": 154.0,
           "unit": "bpm"
         },
+        "resting_hr": {
+          "value": 57.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 12819.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 730.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 9752.0,
+          "unit": "m"
+        },
         "active_minutes": {
           "value": 37.0,
           "unit": "min"
@@ -29377,22 +29377,6 @@
           "value": 32.0,
           "unit": "load"
         },
-        "resting_hr": {
-          "value": 60.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 5909.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 232.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 3915.0,
-          "unit": "m"
-        },
         "stress": {
           "value": 45.0,
           "unit": "score"
@@ -29500,6 +29484,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "resting_hr": {
+          "value": 60.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 5909.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 232.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 3915.0,
+          "unit": "m"
         },
         "active_minutes": {
           "value": 1.0,
@@ -29612,22 +29612,6 @@
           "value": 32.0,
           "unit": "load"
         },
-        "resting_hr": {
-          "value": 58.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 5498.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 206.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 3599.0,
-          "unit": "m"
-        },
         "stress": {
           "value": 44.0,
           "unit": "score"
@@ -29735,6 +29719,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "resting_hr": {
+          "value": 58.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 5498.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 206.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 3599.0,
+          "unit": "m"
         },
         "active_minutes": {
           "value": 0.0,
@@ -29847,22 +29847,6 @@
           "value": 32.0,
           "unit": "load"
         },
-        "resting_hr": {
-          "value": 55.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 5998.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 245.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 3928.0,
-          "unit": "m"
-        },
         "stress": {
           "value": 48.0,
           "unit": "score"
@@ -29970,6 +29954,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "resting_hr": {
+          "value": 55.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 5998.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 245.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 3928.0,
+          "unit": "m"
         },
         "active_minutes": {
           "value": 0.0,
@@ -30317,22 +30317,6 @@
           "value": 32.0,
           "unit": "load"
         },
-        "resting_hr": {
-          "value": 65.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 4404.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 193.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 2942.0,
-          "unit": "m"
-        },
         "stress": {
           "value": 49.0,
           "unit": "score"
@@ -30441,6 +30425,22 @@
           "value": 154.0,
           "unit": "bpm"
         },
+        "resting_hr": {
+          "value": 65.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 4404.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 193.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 2942.0,
+          "unit": "m"
+        },
         "active_minutes": {
           "value": 1.0,
           "unit": "min"
@@ -30547,22 +30547,6 @@
         "training_load": {
           "value": 32.0,
           "unit": "load"
-        },
-        "resting_hr": {
-          "value": 60.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 4768.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 226.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 3142.0,
-          "unit": "m"
         },
         "stress": {
           "value": 55.0,
@@ -30672,6 +30656,22 @@
           "value": 154.0,
           "unit": "bpm"
         },
+        "resting_hr": {
+          "value": 60.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 4768.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 226.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 3142.0,
+          "unit": "m"
+        },
         "active_minutes": {
           "value": 0.0,
           "unit": "min"
@@ -30723,22 +30723,6 @@
         "count": 13183.0
       },
       "metrics": {
-        "resting_hr": {
-          "value": 58.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 13183.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 852.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 9737.0,
-          "unit": "m"
-        },
         "training_load": {
           "value": 54.0,
           "unit": "load"
@@ -30826,6 +30810,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "resting_hr": {
+          "value": 58.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 13183.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 852.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 9737.0,
+          "unit": "m"
         },
         "active_minutes": {
           "value": 61.0,
@@ -30933,18 +30933,6 @@
         "training_load": {
           "value": 54.0,
           "unit": "load"
-        },
-        "steps": {
-          "value": 2940.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 149.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 1904.0,
-          "unit": "m"
         },
         "stress": {
           "value": 46.0,
@@ -31054,6 +31042,18 @@
           "value": 154.0,
           "unit": "bpm"
         },
+        "steps": {
+          "value": 2940.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 149.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 1904.0,
+          "unit": "m"
+        },
         "active_minutes": {
           "value": 0.0,
           "unit": "min"
@@ -31112,22 +31112,6 @@
         "training_load": {
           "value": 54.0,
           "unit": "load"
-        },
-        "resting_hr": {
-          "value": 61.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 8757.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 357.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 5933.0,
-          "unit": "m"
         },
         "afib_readiness": {
           "value": 255.0,
@@ -31289,6 +31273,22 @@
           "value": 154.0,
           "unit": "bpm"
         },
+        "resting_hr": {
+          "value": 61.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 8757.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 357.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 5933.0,
+          "unit": "m"
+        },
         "active_minutes": {
           "value": 9.0,
           "unit": "min"
@@ -31335,7 +31335,7 @@
       "date": "2026-12-08",
       "source": "zepp",
       "stress": {
-        "score": 29.0
+        "score": 50.0
       },
       "rhr": {
         "current": 69.0
@@ -31347,22 +31347,6 @@
         "training_load": {
           "value": 54.0,
           "unit": "load"
-        },
-        "resting_hr": {
-          "value": 69.0,
-          "unit": "bpm"
-        },
-        "steps": {
-          "value": 4800.0,
-          "unit": "steps"
-        },
-        "active_calories": {
-          "value": 201.0,
-          "unit": "kcal"
-        },
-        "distance": {
-          "value": 3144.0,
-          "unit": "m"
         },
         "afib_readiness": {
           "value": 255.0,
@@ -31417,7 +31401,7 @@
           "unit": "bpm"
         },
         "stress": {
-          "value": 29.0,
+          "value": 50.0,
           "unit": "score"
         },
         "stress_min": {
@@ -31425,23 +31409,23 @@
           "unit": "score"
         },
         "stress_max": {
-          "value": 80.0,
+          "value": 87.0,
           "unit": "score"
         },
         "stress_relaxed_pct": {
-          "value": 76.0,
+          "value": 31.0,
           "unit": "%"
         },
         "stress_normal_pct": {
-          "value": 17.0,
+          "value": 27.0,
           "unit": "%"
         },
         "stress_medium_pct": {
-          "value": 6.0,
+          "value": 32.0,
           "unit": "%"
         },
         "stress_high_pct": {
-          "value": 1.0,
+          "value": 10.0,
           "unit": "%"
         },
         "respiratory_rate": {
@@ -31473,19 +31457,19 @@
           "unit": "min"
         },
         "pai_daily": {
-          "value": 0.05003166198730469,
+          "value": 6.429574966430664,
           "unit": "pai"
         },
         "pai_low_zone": {
-          "value": 0.03272056579589844,
+          "value": 1.0,
           "unit": "pai"
         },
         "pai_medium_zone": {
-          "value": 0.01731109619140625,
+          "value": 3.026653289794922,
           "unit": "pai"
         },
         "pai_high_zone": {
-          "value": 0.0,
+          "value": 2.568958282470703,
           "unit": "pai"
         },
         "device_max_hr": {
@@ -31497,19 +31481,19 @@
           "unit": "bpm"
         },
         "pai_total": {
-          "value": 31.754924774169922,
+          "value": 38.13446807861328,
           "unit": "pai"
         },
         "pai_low_zone_minutes": {
-          "value": 3.0,
+          "value": 83.0,
           "unit": "min"
         },
         "pai_medium_zone_minutes": {
-          "value": 0.0,
+          "value": 22.0,
           "unit": "min"
         },
         "pai_high_zone_minutes": {
-          "value": 0.0,
+          "value": 2.0,
           "unit": "min"
         },
         "pai_low_zone_lower_hr": {
@@ -31523,6 +31507,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "resting_hr": {
+          "value": 69.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 4800.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 201.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 3144.0,
+          "unit": "m"
         },
         "active_minutes": {
           "value": 8.0,
@@ -31570,7 +31570,7 @@
       "date": "2026-12-09",
       "source": "zepp",
       "stress": {
-        "score": null
+        "score": 50.0
       },
       "rhr": {
         "current": 63.0
@@ -31592,12 +31592,120 @@
           "unit": "steps"
         },
         "active_calories": {
-          "value": 34.0,
+          "value": 270.0,
           "unit": "kcal"
         },
         "distance": {
-          "value": 555.0,
+          "value": 4410.0,
           "unit": "m"
+        },
+        "stress": {
+          "value": 50.0,
+          "unit": "score"
+        },
+        "stress_min": {
+          "value": 13.0,
+          "unit": "score"
+        },
+        "stress_max": {
+          "value": 85.0,
+          "unit": "score"
+        },
+        "stress_relaxed_pct": {
+          "value": 34.0,
+          "unit": "%"
+        },
+        "stress_normal_pct": {
+          "value": 23.0,
+          "unit": "%"
+        },
+        "stress_medium_pct": {
+          "value": 34.0,
+          "unit": "%"
+        },
+        "stress_high_pct": {
+          "value": 9.0,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 14.9,
+          "unit": "brpm"
+        },
+        "respiratory_rate_min": {
+          "value": 11.0,
+          "unit": "brpm"
+        },
+        "respiratory_rate_max": {
+          "value": 21.0,
+          "unit": "brpm"
+        },
+        "spo2_odi": {
+          "value": 0.19,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 311.0,
+          "unit": "min"
+        },
+        "pai_daily": {
+          "value": 0.4283409118652344,
+          "unit": "pai"
+        },
+        "pai_low_zone": {
+          "value": 0.2751045227050781,
+          "unit": "pai"
+        },
+        "pai_medium_zone": {
+          "value": 0.15323638916015625,
+          "unit": "pai"
+        },
+        "pai_high_zone": {
+          "value": 0.0,
+          "unit": "pai"
+        },
+        "device_max_hr": {
+          "value": 193.0,
+          "unit": "bpm"
+        },
+        "device_resting_hr": {
+          "value": 62.0,
+          "unit": "bpm"
+        },
+        "pai_total": {
+          "value": 37.89204788208008,
+          "unit": "pai"
+        },
+        "pai_low_zone_minutes": {
+          "value": 35.0,
+          "unit": "min"
+        },
+        "pai_medium_zone_minutes": {
+          "value": 2.0,
+          "unit": "min"
+        },
+        "pai_high_zone_minutes": {
+          "value": 0.0,
+          "unit": "min"
+        },
+        "pai_low_zone_lower_hr": {
+          "value": 101.0,
+          "unit": "bpm"
+        },
+        "pai_medium_zone_lower_hr": {
+          "value": 116.0,
+          "unit": "bpm"
+        },
+        "pai_high_zone_lower_hr": {
+          "value": 154.0,
+          "unit": "bpm"
         },
         "active_minutes": {
           "value": 0.0,
@@ -31626,6 +31734,176 @@
         "step_goal": {
           "value": 8000.0,
           "unit": "steps"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "source": "zepp",
+      "stress": {
+        "score": 32.0
+      },
+      "rhr": {
+        "current": 63.0
+      },
+      "steps": {
+        "count": 4594.0
+      },
+      "metrics": {
+        "stress": {
+          "value": 32.0,
+          "unit": "score"
+        },
+        "stress_min": {
+          "value": 15.0,
+          "unit": "score"
+        },
+        "stress_max": {
+          "value": 82.0,
+          "unit": "score"
+        },
+        "stress_relaxed_pct": {
+          "value": 72.0,
+          "unit": "%"
+        },
+        "stress_normal_pct": {
+          "value": 20.0,
+          "unit": "%"
+        },
+        "stress_medium_pct": {
+          "value": 7.0,
+          "unit": "%"
+        },
+        "stress_high_pct": {
+          "value": 1.0,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 13.2,
+          "unit": "brpm"
+        },
+        "respiratory_rate_min": {
+          "value": 11.0,
+          "unit": "brpm"
+        },
+        "respiratory_rate_max": {
+          "value": 18.0,
+          "unit": "brpm"
+        },
+        "spo2_odi": {
+          "value": 0.18,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 317.0,
+          "unit": "min"
+        },
+        "pai_daily": {
+          "value": 0.00312042236328125,
+          "unit": "pai"
+        },
+        "pai_low_zone": {
+          "value": 0.00312042236328125,
+          "unit": "pai"
+        },
+        "pai_medium_zone": {
+          "value": 0.0,
+          "unit": "pai"
+        },
+        "pai_high_zone": {
+          "value": 0.0,
+          "unit": "pai"
+        },
+        "device_max_hr": {
+          "value": 193.0,
+          "unit": "bpm"
+        },
+        "device_resting_hr": {
+          "value": 62.0,
+          "unit": "bpm"
+        },
+        "pai_total": {
+          "value": 37.31560134887695,
+          "unit": "pai"
+        },
+        "pai_low_zone_minutes": {
+          "value": 1.0,
+          "unit": "min"
+        },
+        "pai_medium_zone_minutes": {
+          "value": 0.0,
+          "unit": "min"
+        },
+        "pai_high_zone_minutes": {
+          "value": 0.0,
+          "unit": "min"
+        },
+        "pai_low_zone_lower_hr": {
+          "value": 101.0,
+          "unit": "bpm"
+        },
+        "pai_medium_zone_lower_hr": {
+          "value": 116.0,
+          "unit": "bpm"
+        },
+        "pai_high_zone_lower_hr": {
+          "value": 154.0,
+          "unit": "bpm"
+        },
+        "resting_hr": {
+          "value": 63.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 4594.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 203.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 3049.0,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "source": "zepp",
+      "stress": {
+        "score": null
+      },
+      "rhr": {
+        "current": 70.0
+      },
+      "steps": {
+        "count": 746.0
+      },
+      "metrics": {
+        "resting_hr": {
+          "value": 70.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 746.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 46.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 480.0,
+          "unit": "m"
         }
       }
     }

@@ -2,8 +2,8 @@
   "meta": {
     "user": "ITon",
     "device": "Garmin archive / Amazfit T-Rex 3",
-    "date_range": "2026-03-14 to 2026-12-09",
-    "nights_collected": 261,
+    "date_range": "2026-03-14 to 2026-12-11",
+    "nights_collected": 263,
     "missing": [
       "2026-04-07"
     ],
@@ -3845,6 +3845,40 @@
       "source": "zepp",
       "score": 59,
       "duration_minutes": 299,
+      "session_count": 1,
+      "other_sleep_minutes": 0
+    },
+    {
+      "d": "2026-12-10",
+      "t": "4h 46m",
+      "dp": "51m",
+      "li": "2h 43m",
+      "rm": "1h 12m",
+      "aw": "25m",
+      "bd": "12:20 AM",
+      "wk": "05:31 AM",
+      "r": 63.0,
+      "bb": null,
+      "source": "zepp",
+      "score": 54,
+      "duration_minutes": 286,
+      "session_count": 1,
+      "other_sleep_minutes": 0
+    },
+    {
+      "d": "2026-12-11",
+      "t": "4h 50m",
+      "dp": "1h 7m",
+      "li": "2h 54m",
+      "rm": "49m",
+      "aw": "27m",
+      "bd": "12:31 AM",
+      "wk": "05:48 AM",
+      "r": 70.0,
+      "bb": null,
+      "source": "zepp",
+      "score": 53,
+      "duration_minutes": 290,
       "session_count": 1,
       "other_sleep_minutes": 0
     }

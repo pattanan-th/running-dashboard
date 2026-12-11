@@ -2,7 +2,7 @@
   "meta": {
     "version": 2,
     "note": "Shoe rotation tracker. km = base_km (Garmin gear, as of base_date) + Zepp runs logged with the shoe's gear_ids (zepp_shoes.py, every sync).",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-11"
   },
   "shoes": [
     {
@@ -129,10 +129,11 @@
   "unassigned": [
     {
       "gear_id": null,
-      "runs": 1,
-      "km": 0.0,
+      "runs": 2,
+      "km": 0.4,
       "dates": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-09"
       ]
     }
   ]

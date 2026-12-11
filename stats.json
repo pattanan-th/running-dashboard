@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-09",
+    "generated": "2026-12-11",
     "source": "Garmin archive + Zepp",
     "split_rankings_source": "Garmin archive + Zepp recorded distance",
     "zones_source": "Garmin archive",
@@ -1403,6 +1403,15 @@
       "gain": 34.47,
       "source": "zepp",
       "id": "zepp:1796427019"
+    },
+    {
+      "d": "2026-12-09",
+      "km": 0.401,
+      "min": 2.58,
+      "cal": 29,
+      "gain": 3.11,
+      "source": "zepp",
+      "id": "zepp:1796816256"
     }
   ],
   "rankings": {
@@ -6353,6 +6362,13 @@
         "name": "Si Racha Running"
       },
       {
+        "time": "0.4 km",
+        "pace": "6:26",
+        "date": "2026-12-09",
+        "name": "Run",
+        "source": "zepp"
+      },
+      {
         "time": "0.0 km",
         "pace": "2:36:59",
         "date": "2026-12-05",
@@ -6362,11 +6378,11 @@
     ]
   },
   "lifetime": {
-    "runs": 185,
-    "km": 1336.64,
-    "hours": 206.75,
-    "calories": 107654.0,
-    "elevation_m": 25321.86,
+    "runs": 186,
+    "km": 1337.04,
+    "hours": 206.8,
+    "calories": 107683.0,
+    "elevation_m": 25324.97,
     "since": "2023-05-04"
   },
   "zones_sec": [
@@ -6393,9 +6409,9 @@
       "hours": 40.34
     },
     "2026": {
-      "runs": 119,
-      "km": 1006.92,
-      "hours": 149.45
+      "runs": 120,
+      "km": 1007.32,
+      "hours": 149.49
     }
   },
   "by_month": {
@@ -6422,7 +6438,7 @@
     "2026-09": 120.59,
     "2026-10": 116.11,
     "2026-11": 47.2,
-    "2026-12": 4.61
+    "2026-12": 5.01
   },
   "best": {
     "fastest_1km": "4:53",
@@ -14418,6 +14434,16 @@
         "date": "2025-10-05",
         "name": "Run",
         "source": "garmin"
+      },
+      {
+        "duration_seconds": 155,
+        "time": "2:35",
+        "distance_m": 401.0,
+        "pace": "6:26",
+        "date": "2026-12-09",
+        "name": "Run",
+        "source": "zepp",
+        "id": "zepp:1796816256"
       }
     ]
   }
