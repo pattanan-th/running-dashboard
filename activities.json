@@ -2739,6 +2739,48 @@
       "calories": 90,
       "walk_pct": null,
       "note": "Driving · 28.97 km · 38:12 · HR เฉลี่ย 74 / สูงสุด 90 bpm. ค่ารวมไม่บอกความหนักของแต่ละช่วง; ยังไม่ยืนยันว่าเป็น Easy หรือ Tempo. HR เฉลี่ยไม่ใช่เวลาที่อยู่แต่ละ Zone; walk% ยังไม่มีข้อมูลที่ยืนยันหน่วยได้."
+    },
+    {
+      "id": "zepp:1797065838",
+      "source": "zepp",
+      "date": "2026-12-12",
+      "start_time": "2026-12-12T08:57:18+00:00",
+      "name": "Unknown:190",
+      "workout_type": "unknown:190",
+      "wk": null,
+      "dist": 2.139,
+      "time": "21:18",
+      "duration_seconds": 1278,
+      "pace": "9:58",
+      "hr_avg": 126,
+      "hr_max": 145,
+      "cad": null,
+      "stride": null,
+      "ascent": 9.81,
+      "calories": 181,
+      "walk_pct": null,
+      "note": "Unknown:190 · 2.14 km · 21:18 · HR เฉลี่ย 126 / สูงสุด 145 bpm. ค่ารวมไม่บอกความหนักของแต่ละช่วง; ยังไม่ยืนยันว่าเป็น Easy หรือ Tempo. HR เฉลี่ยไม่ใช่เวลาที่อยู่แต่ละ Zone; walk% ยังไม่มีข้อมูลที่ยืนยันหน่วยได้."
+    },
+    {
+      "id": "zepp:1797069676",
+      "source": "zepp",
+      "date": "2026-12-12",
+      "start_time": "2026-12-12T10:01:16+00:00",
+      "name": "Water Rowing",
+      "workout_type": "water_rowing",
+      "wk": null,
+      "dist": 3.654,
+      "time": "48:20",
+      "duration_seconds": 2900,
+      "pace": "13:14",
+      "hr_avg": 123,
+      "hr_max": 158,
+      "cad": 6.0,
+      "stride": null,
+      "ascent": null,
+      "calories": 398,
+      "walk_pct": null,
+      "note": "Water Rowing · 3.65 km · 48:20 · HR เฉลี่ย 123 / สูงสุด 158 bpm. ค่ารวมไม่บอกความหนักของแต่ละช่วง; ยังไม่ยืนยันว่าเป็น Easy หรือ Tempo. HR เฉลี่ยไม่ใช่เวลาที่อยู่แต่ละ Zone; walk% ยังไม่มีข้อมูลที่ยืนยันหน่วยได้."
     }
   ]
 }
