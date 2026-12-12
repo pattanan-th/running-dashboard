@@ -1412,6 +1412,15 @@
       "gain": 3.11,
       "source": "zepp",
       "id": "zepp:1796816256"
+    },
+    {
+      "d": "2026-12-12",
+      "km": 1.549,
+      "min": 19.08,
+      "cal": 219,
+      "gain": 105.69,
+      "source": "zepp",
+      "id": "zepp:1797055528"
     }
   ],
   "rankings": {
@@ -2568,6 +2577,16 @@
         "name": "Si Racha - W5 Sun Easy Run",
         "pace": "11:18",
         "source": "garmin"
+      },
+      {
+        "time": "12:02",
+        "seconds": 722.0735294117649,
+        "pace": "12:02",
+        "date": "2026-12-12",
+        "name": "Trail Run",
+        "source": "zepp",
+        "id": "zepp:1797055528",
+        "method": "recorded_distance_elapsed_interpolated"
       },
       {
         "time": "12:17",
@@ -6338,6 +6357,13 @@
         "source": "zepp"
       },
       {
+        "time": "1.5 km",
+        "pace": "12:19",
+        "date": "2026-12-12",
+        "name": "Trail Run",
+        "source": "zepp"
+      },
+      {
         "time": "1.3 km",
         "pace": "10:53",
         "date": "2023-11-22",
@@ -6378,11 +6404,11 @@
     ]
   },
   "lifetime": {
-    "runs": 186,
-    "km": 1337.04,
-    "hours": 206.8,
-    "calories": 107683.0,
-    "elevation_m": 25324.97,
+    "runs": 187,
+    "km": 1338.59,
+    "hours": 207.11,
+    "calories": 107902.0,
+    "elevation_m": 25430.66,
     "since": "2023-05-04"
   },
   "zones_sec": [
@@ -6409,9 +6435,9 @@
       "hours": 40.34
     },
     "2026": {
-      "runs": 120,
-      "km": 1007.32,
-      "hours": 149.49
+      "runs": 121,
+      "km": 1008.87,
+      "hours": 149.81
     }
   },
   "by_month": {
@@ -6438,7 +6464,7 @@
     "2026-09": 120.59,
     "2026-10": 116.11,
     "2026-11": 47.2,
-    "2026-12": 5.01
+    "2026-12": 6.56
   },
   "best": {
     "fastest_1km": "4:53",
@@ -7697,6 +7723,14 @@
         "name": "Trail Run",
         "source": "zepp",
         "id": "zepp:1789258587"
+      },
+      {
+        "distance_m": 545.3,
+        "pace": "9:10",
+        "date": "2026-12-12",
+        "name": "Trail Run",
+        "source": "zepp",
+        "id": "zepp:1797055528"
       },
       {
         "distance_m": 539.0957728794647,
@@ -9203,6 +9237,14 @@
         "name": "Si Racha Trail Running",
         "source": "garmin",
         "id": "garmin:21645536036"
+      },
+      {
+        "distance_m": 853.6299999999999,
+        "pace": "11:43",
+        "date": "2026-12-12",
+        "name": "Trail Run",
+        "source": "zepp",
+        "id": "zepp:1797055528"
       },
       {
         "distance_m": 841.98681640625,
@@ -14341,6 +14383,16 @@
         "date": "2026-05-23",
         "name": "Run",
         "source": "garmin"
+      },
+      {
+        "duration_seconds": 1145,
+        "time": "19:05",
+        "distance_m": 1549.0,
+        "pace": "12:19",
+        "date": "2026-12-12",
+        "name": "Trail Run",
+        "source": "zepp",
+        "id": "zepp:1797055528"
       },
       {
         "duration_seconds": 1128.0,

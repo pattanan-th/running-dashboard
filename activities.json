@@ -1040,6 +1040,34 @@
   ],
   "easy_runs": [
     {
+      "id": "zepp:1797055528",
+      "source": "zepp",
+      "date": "2026-12-12",
+      "start_time": "2026-12-12T06:05:28+00:00",
+      "name": "Trail Run",
+      "workout_type": "trail_running",
+      "wk": null,
+      "dist": 1.549,
+      "time": "19:05",
+      "duration_seconds": 1145,
+      "pace": "12:19",
+      "hr_avg": 150,
+      "hr_max": 174,
+      "cad": 120.0,
+      "stride": 0.67,
+      "ascent": 105.69,
+      "calories": 219,
+      "walk_pct": null,
+      "note": "Trail Run · 1.55 km · 19:05 · HR เฉลี่ย 150 / สูงสุด 174 bpm. Trail: อ่าน pace ร่วมกับความชันและสภาพเส้นทาง ไม่เทียบกับถนนตรงๆ. ค่ารวมไม่บอกความหนักของแต่ละช่วง; ยังไม่ยืนยันว่าเป็น Easy หรือ Tempo. HR เฉลี่ยไม่ใช่เวลาที่อยู่แต่ละ Zone; walk% ยังไม่มีข้อมูลที่ยืนยันหน่วยได้.",
+      "best_efforts": {
+        "1 km": 722.0735294117649
+      },
+      "best_time_efforts": {
+        "5 min": 545.3,
+        "10 min": 853.6299999999999
+      }
+    },
+    {
       "id": "zepp:1796816256",
       "source": "zepp",
       "date": "2026-12-09",

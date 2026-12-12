@@ -63,7 +63,7 @@
       "id": 4,
       "name": "ASICS GEL-Venture 10",
       "nick": "GV10",
-      "km": 76,
+      "km": 77,
       "first_use": "2026-05-01",
       "role": "Trail",
       "color": "#bc8cff",
@@ -73,9 +73,9 @@
       "gear_ids": [
         "847B25E0-C699-4150-A09A-ED2C7895B5AA"
       ],
-      "zepp_km": 39.6,
-      "zepp_runs": 4,
-      "last_used": "2026-11-15"
+      "zepp_km": 41.1,
+      "zepp_runs": 5,
+      "last_used": "2026-12-12"
     },
     {
       "id": 5,
