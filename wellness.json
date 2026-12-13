@@ -32032,7 +32032,7 @@
       "date": "2026-12-11",
       "source": "zepp",
       "stress": {
-        "score": 43.0
+        "score": 47.0
       },
       "rhr": {
         "current": 70.0
@@ -32114,7 +32114,7 @@
           "unit": "m"
         },
         "stress": {
-          "value": 43.0,
+          "value": 47.0,
           "unit": "score"
         },
         "stress_min": {
@@ -32122,11 +32122,11 @@
           "unit": "score"
         },
         "stress_max": {
-          "value": 86.0,
+          "value": 88.0,
           "unit": "score"
         },
         "stress_relaxed_pct": {
-          "value": 49.0,
+          "value": 42.0,
           "unit": "%"
         },
         "stress_normal_pct": {
@@ -32134,11 +32134,11 @@
           "unit": "%"
         },
         "stress_medium_pct": {
-          "value": 14.0,
+          "value": 18.0,
           "unit": "%"
         },
         "stress_high_pct": {
-          "value": 14.0,
+          "value": 17.0,
           "unit": "%"
         },
         "respiratory_rate": {
@@ -32170,15 +32170,15 @@
           "unit": "min"
         },
         "pai_daily": {
-          "value": 32.82684326171875,
+          "value": 36.338497161865234,
           "unit": "pai"
         },
         "pai_low_zone": {
-          "value": 4.120380401611328,
+          "value": 7.0,
           "unit": "pai"
         },
         "pai_medium_zone": {
-          "value": 14.163519859313965,
+          "value": 15.689436912536621,
           "unit": "pai"
         },
         "pai_high_zone": {
@@ -32194,15 +32194,15 @@
           "unit": "bpm"
         },
         "pai_total": {
-          "value": 46.15263366699219,
+          "value": 49.66428756713867,
           "unit": "pai"
         },
         "pai_low_zone_minutes": {
-          "value": 228.0,
+          "value": 353.0,
           "unit": "min"
         },
         "pai_medium_zone_minutes": {
-          "value": 108.0,
+          "value": 135.0,
           "unit": "min"
         },
         "pai_high_zone_minutes": {
@@ -32267,13 +32267,13 @@
       "date": "2026-12-12",
       "source": "zepp",
       "stress": {
-        "score": null
+        "score": 26.0
       },
       "rhr": {
         "current": 72.0
       },
       "steps": {
-        "count": 6241.0
+        "count": 8840.0
       },
       "metrics": {
         "training_load": {
@@ -32285,19 +32285,19 @@
           "unit": "bpm"
         },
         "steps": {
-          "value": 6241.0,
+          "value": 8840.0,
           "unit": "steps"
         },
         "active_calories": {
-          "value": 1037.0,
+          "value": 1133.0,
           "unit": "kcal"
         },
         "distance": {
-          "value": 4367.0,
+          "value": 6042.0,
           "unit": "m"
         },
         "respiratory_rate": {
-          "value": 10.0,
+          "value": 13.6,
           "unit": "brpm"
         },
         "respiratory_rate_min": {
@@ -32305,11 +32305,107 @@
           "unit": "brpm"
         },
         "respiratory_rate_max": {
-          "value": 10.0,
+          "value": 17.0,
           "unit": "brpm"
         },
+        "afib_readiness": {
+          "value": 255.0,
+          "unit": "score"
+        },
+        "ahi_baseline": {
+          "value": 0.2749999761581421,
+          "unit": "events/h"
+        },
+        "ahi_readiness": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "hrv_baseline": {
+          "value": 55.0,
+          "unit": "ms"
+        },
+        "hrv_readiness": {
+          "value": 76.0,
+          "unit": "score"
+        },
+        "mental_readiness": {
+          "value": 255.0,
+          "unit": "score"
+        },
+        "physical_readiness": {
+          "value": 255.0,
+          "unit": "score"
+        },
+        "readiness": {
+          "value": 83.0,
+          "unit": "score"
+        },
+        "rhr_baseline": {
+          "value": 59.0,
+          "unit": "bpm"
+        },
+        "rhr_readiness": {
+          "value": 75.0,
+          "unit": "score"
+        },
+        "skin_temp_readiness": {
+          "value": 92.0,
+          "unit": "score"
+        },
+        "sleep_hrv": {
+          "value": 52.0,
+          "unit": "ms"
+        },
+        "sleep_rhr": {
+          "value": 63.0,
+          "unit": "bpm"
+        },
+        "stress": {
+          "value": 26.0,
+          "unit": "score"
+        },
+        "stress_min": {
+          "value": 15.0,
+          "unit": "score"
+        },
+        "stress_max": {
+          "value": 58.0,
+          "unit": "score"
+        },
+        "stress_relaxed_pct": {
+          "value": 86.0,
+          "unit": "%"
+        },
+        "stress_normal_pct": {
+          "value": 14.0,
+          "unit": "%"
+        },
+        "stress_medium_pct": {
+          "value": 0.0,
+          "unit": "%"
+        },
+        "stress_high_pct": {
+          "value": 0.0,
+          "unit": "%"
+        },
+        "spo2_odi": {
+          "value": 0.13,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 446.0,
+          "unit": "min"
+        },
         "active_minutes": {
-          "value": 121.0,
+          "value": 147.0,
           "unit": "min"
         },
         "active_minutes_goal": {
@@ -32321,7 +32417,7 @@
           "unit": "kcal"
         },
         "calories": {
-          "value": 1037.0,
+          "value": 1133.0,
           "unit": "kcal"
         },
         "cycling_distance": {
@@ -32337,16 +32433,79 @@
           "unit": "steps"
         },
         "hybrid_charge": {
-          "value": 19.0,
+          "value": 68.0,
           "unit": "score"
         },
         "mental_charge": {
-          "value": 5.158923149108887,
+          "value": 52.846885681152344,
           "unit": "score"
         },
         "physical_charge": {
-          "value": 51.648292541503906,
+          "value": 82.7796630859375,
           "unit": "score"
+        }
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "source": "zepp",
+      "stress": {
+        "score": null
+      },
+      "rhr": {
+        "current": 63.0
+      },
+      "steps": {
+        "count": 75.0
+      },
+      "metrics": {
+        "training_load": {
+          "value": 120.0,
+          "unit": "load"
+        },
+        "resting_hr": {
+          "value": 63.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 75.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 6.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 48.0,
+          "unit": "m"
+        },
+        "active_minutes": {
+          "value": 0.0,
+          "unit": "min"
+        },
+        "active_minutes_goal": {
+          "value": 30.0,
+          "unit": "min"
+        },
+        "calorie_goal": {
+          "value": 300.0,
+          "unit": "kcal"
+        },
+        "calories": {
+          "value": 6.0,
+          "unit": "kcal"
+        },
+        "cycling_distance": {
+          "value": 0.0,
+          "unit": "m"
+        },
+        "running_distance": {
+          "value": 0.0,
+          "unit": "m"
+        },
+        "step_goal": {
+          "value": 8000.0,
+          "unit": "steps"
         }
       }
     }
