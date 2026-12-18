@@ -622,6 +622,7 @@ canvas { background: transparent; }
     <button class="tab" data-page="stats">📊 Stats</button>
     <button class="tab" data-page="sub2">🎯 Plan</button>
     <button class="tab" data-page="quest">⚔️ Side Quest</button>
+    <button class="tab" data-page="trailmaster">⛰️ Trail Master</button>
     <button class="tab" data-page="road100k">🛣️ Road to 100k</button>
     <button class="tab" data-page="runs">🏃 Runs</button>
     <button class="tab" data-page="sleep">💤 Sleep</button>
@@ -999,6 +1000,100 @@ renderTypes();renderOptions();show();})();</script><div class="card">
     <h2>🏋️ Push / Pull / Leg</h2>
     <div id="s2-gym"></div>
   </div>
+</section>
+<!-- ============= TRAIL MASTER: Korat X Trail Series 2027 ============= -->
+<section class="page" id="page-trailmaster">
+  <div class="card">
+    <h2>⛰️ Trail Master · Korat X Trail Series 2027</h2>
+    <div style="display:flex;gap:10px;align-items:baseline;flex-wrap:wrap">
+      <span id="tm-days" style="font-size:22px;font-weight:700"></span>
+      <span id="tm-next" style="font-size:12px;color:var(--text-muted)"></span>
+    </div>
+    <div class="stat-grid three" style="margin-top:10px">
+      <div class="stat"><div class="stat-label">รวม 4 สนาม</div><div class="stat-value">116.9 km</div></div>
+      <div class="stat"><div class="stat-label">ขึ้นสะสม</div><div class="stat-value">+3,077 m</div></div>
+      <div class="stat"><div class="stat-label">เป้า</div><div class="stat-value">จบครบ 4 = Master</div></div>
+    </div>
+    <table style="margin-top:10px"><thead><tr><th>สนาม</th><th>วันแข่ง</th><th class="numeric">ระยะ · ขึ้น</th><th class="numeric">Cut-off</th><th class="numeric">เป้าเวลา</th></tr></thead><tbody>
+      <tr><td><strong>RPT-25</strong> Rimpha<div class="cue">สนามแรก · เป้าหลักของช่วงแรก</div></td><td style="white-space:nowrap">อา 4 ก.ค.</td><td class="numeric">26.7 km · 670 m</td><td class="numeric">8 ชม.</td><td class="numeric" style="white-space:nowrap">6:00-7:00</td></tr>
+      <tr><td><strong>KRT-30</strong> Korest<div class="cue">ห่างสนามแรก 7 สัปดาห์ · หน้าฝน</div></td><td style="white-space:nowrap">อา 22 ส.ค.</td><td class="numeric">29.0 km · 702 m</td><td class="numeric">8 ชม.</td><td class="numeric" style="white-space:nowrap">6:15-7:15</td></tr>
+      <tr><td><strong>KXT-25</strong> Khao Yai<div class="cue">ปล่อยตัว 05:45 · ช่วงพักยาวสุด 8 สัปดาห์</div></td><td style="white-space:nowrap">อา 17 ต.ค.</td><td class="numeric">27.5 km · 625 m</td><td class="numeric">8 ชม.</td><td class="numeric" style="white-space:nowrap">5:45-6:45</td></tr>
+      <tr><td><strong>CXT-30</strong> Cuesta<div class="cue">ยากสุด · ขึ้นเกือบ 2 เท่า · ห่างแค่ 5 สัปดาห์</div></td><td style="white-space:nowrap">อา 21 พ.ย.</td><td class="numeric">33.7 km · 1,080 m</td><td class="numeric">9 ชม.</td><td class="numeric" style="white-space:nowrap">7:15-8:15</td></tr>
+    </tbody></table>
+    <div class="alert-box" style="margin-top:10px;font-size:12px">เป้าเวลาประมาณจากเขาฉลาก 15 พ.ย. (5.5 km +193 m ≈ 18:20/km, ชันกว่า RPT) + Korat HM 2:23 · ตัวเลขเป็นประมาณการ ปรับหลัง long run บนเทรลครั้งแรกที่เกิน 3 ชม. · เป้าทุกสนาม = <strong>จบก่อน cut-off อย่างปลอดภัย</strong> ไม่ใช่ทำเวลา</div>
+  </div>
+
+  <div class="card">
+    <h2>🗓️ โครงสัปดาห์</h2>
+    <table><thead><tr><th>วัน</th><th>ทำอะไร</th></tr></thead><tbody>
+      <tr><td>จันทร์</td><td>เวท Leg (squat, lunge, step-down ช้าๆ เพื่อขาลงเขา, calf raise)</td></tr>
+      <tr><td>อังคาร</td><td>เวท Push + core</td></tr>
+      <tr><td>พุธ</td><td>เวท Pull + core</td></tr>
+      <tr><td>พฤหัส</td><td>พัก / เดิน</td></tr>
+      <tr><td>ศุกร์</td><td><strong>Hill</strong> · ขึ้นเนิน / ลู่ชัน / บันได (ตามเฟส)</td></tr>
+      <tr><td>เสาร์</td><td>Easy HR ≤145 · เฟสหลังเป็น back-to-back</td></tr>
+      <tr><td>อาทิตย์</td><td><strong>Long</strong> บนเทรลถ้าทำได้ · วัดเป็น <strong>เวลา</strong> ไม่ใช่ระยะ</td></tr>
+    </tbody></table>
+    <div style="font-size:12px;color:var(--text-muted);margin-top:6px">ช่วง Reset/Base วิ่ง easy ตามโปรแกรม Amazfit ได้ · ศุกร์กับ long วันอาทิตย์ยึดตารางนี้ · ทุกสัปดาห์ที่ 4 = recovery (ลด ~30%)</div>
+  </div>
+
+  <div class="card">
+    <h2>📈 เฟสสู่ RPT-25 (4 ก.ค.)</h2>
+    <table><thead><tr><th>เฟส</th><th>ศุกร์ (Hill)</th><th>เสาร์</th><th>อาทิตย์ (Long)</th></tr></thead><tbody>
+      <tr><td><strong>0 · Reset</strong><div class="cue">21 ธ.ค. – 17 ม.ค. · 4 สัปดาห์</div></td><td>easy 30-40 นาที + strides 4×20 วิ</td><td>easy 30-40 นาที</td><td>60 → 75 → 90 → 60 นาที (เดินสลับวิ่งได้)</td></tr>
+      <tr><td><strong>1 · Base</strong><div class="cue">18 ม.ค. – 14 มี.ค. · 8 สัปดาห์</div></td><td>เนินสั้น 6-10 × 45-60 วิ ขึ้นแรง เดินลง</td><td>easy 40-50 นาที</td><td>1:45 → 2:30 · ขึ้นสะสม 200-400 m · เขาฉลากเดือนละ 1-2 ครั้ง</td></tr>
+      <tr><td><strong>2 · Build</strong><div class="cue">15 มี.ค. – 9 พ.ค. · 8 สัปดาห์</div></td><td>6-8 × 3-4 นาที ชัน (ลู่ 10-12%) / พัก 2 นาที · หรือบันได 30-40 นาที</td><td>easy 50-60 นาที + บันไดท้าย 10 นาที</td><td>2:30 → 3:30 บนเทรล · +400-600 m · ซ้อมกินเจลทุกครั้ง</td></tr>
+      <tr><td><strong>3 · Peak</strong><div class="cue">10 พ.ค. – 13 มิ.ย. · 5 สัปดาห์</div></td><td>4 × 8-10 นาที ชันต่อเนื่อง</td><td><strong>back-to-back</strong> 1:15-1:30 เทรล/เนิน</td><td>3:30 → <strong>4:00 (~20 km +700 m)</strong> = ซ้อมใหญ่ ใส่เป้ อุปกรณ์ อาหาร ครบเหมือนวันแข่ง</td></tr>
+      <tr><td><strong>4 · Taper</strong><div class="cue">14 มิ.ย. – 4 ก.ค. · 3 สัปดาห์</div></td><td>ลดเหลือ 70% → 50% · ยังมีเนินสั้นๆ</td><td>easy 30-40 นาที</td><td>2:30 → 1:30 → <strong>RACE</strong></td></tr>
+    </tbody></table>
+    <div class="alert-box" style="margin-top:10px;font-size:12px">เม.ย.-พ.ค. ร้อนจัด → long run ออกก่อน 06:00 · ดื่ม 500-700 ml/ชม. + เกลือแร่ · ถ้าวันไหนร้อนมาก ใช้ HR คุม ไม่ใช่ pace</div>
+  </div>
+
+  <div class="card">
+    <h2>🔁 ระหว่างสนาม (หลังจบแต่ละสนาม)</h2>
+    <table><thead><tr><th>ช่วง</th><th>สัปดาห์</th><th>ทำอะไร</th></tr></thead><tbody>
+      <tr><td>RPT → KRT</td><td class="numeric">7</td><td>1 recovery (เดิน/easy) · 4 rebuild (long 3:00 → 4:00) · 2 taper</td></tr>
+      <tr><td>KRT → KXT</td><td class="numeric">8</td><td>1 recovery · 5 build (long ถึง 4:00-4:30, +800 m) · 2 taper · <strong>ใช้ช่วงนี้เริ่มเตรียม CXT</strong></td></tr>
+      <tr><td>KXT → CXT</td><td class="numeric">5</td><td>1 recovery · 2 build (long 4:30-5:00 +900-1,000 m ครั้งเดียว) · 2 taper · <strong>ห้ามเพิ่มอะไรใหม่</strong></td></tr>
+    </tbody></table>
+    <div style="font-size:12px;color:var(--text-muted);margin-top:6px">ก.ค.-ต.ค. หน้าฝน: ทางลื่น เป็นโคลน ช้ากว่าแห้ง 10-20% · ใช้รองเท้าดอกลึก (GEL-Venture 10) · ซ้อมลงเขาบนทางเปียกให้ชิน</div>
+  </div>
+
+  <div class="card">
+    <h2>🚦 เกณฑ์ก่อนซ้อม (ใช้ทุกวัน)</h2>
+    <table><thead><tr><th>เช้านั้น</th><th>ทำ</th></tr></thead><tbody>
+      <tr><td>RHR ≤58 และนอน ≥6h30</td><td>✅ ตามแผนเต็ม</td></tr>
+      <tr><td>RHR 59-61 หรือนอน &lt;6h30</td><td>🟡 ตัด Hill เป็น easy · long ลด ~30%</td></tr>
+      <tr><td>RHR ≥62</td><td>🔴 เดิน หรือพัก</td></tr>
+    </tbody></table>
+    <div style="font-size:12px;color:var(--text-muted);margin-top:6px">เฟส Reset จะผ่านไปเฟส Base ได้เมื่อ RHR กลับมา ≤58 อย่างน้อย 5 ใน 7 วัน · นอนคือตัวแปรหลักที่ผ่านมา</div>
+  </div>
+
+  <div class="card">
+    <h2>🍌 อาหาร & อุปกรณ์</h2>
+    <div style="font-size:13px;line-height:1.7">
+      • Long run เกิน 90 นาที: คาร์บ 40-60 g/ชม. (เจล 1 ซองทุก 30-40 นาที หรือกล้วยตาก) · น้ำ 500-700 ml/ชม.<br>
+      • ทดลองทุกอย่างใน long run ก่อน · <strong>วันแข่งไม่ใช้ของใหม่</strong><br>
+      • อุปกรณ์ทั่วไปของเทรล: เป้น้ำ ≥1.5 L · นกหวีด · ผ้าห่มฉุกเฉิน · เสื้อกันฝนบาง · มือถือ (เช็กอุปกรณ์บังคับของแต่ละสนามจากผู้จัดอีกที)
+    </div>
+    <h3>✅ เช็กลิสต์ก่อนแข่ง</h3>
+    <div id="tm-list" style="font-size:13px;line-height:1.9"></div>
+  </div>
+  <script>
+  (function(){
+    var races=[['RPT-25',new Date(2027,6,4)],['KRT-30',new Date(2027,7,22)],['KXT-25',new Date(2027,9,17)],['CXT-30',new Date(2027,10,21)]];
+    var today=new Date(new Date().setHours(0,0,0,0)), nx=null;
+    for(var i=0;i<races.length;i++){ if(races[i][1]>=today){ nx=races[i]; break; } }
+    var el=document.getElementById('tm-days'), sub=document.getElementById('tm-next');
+    if(el){ if(!nx){ el.textContent='จบ series แล้ว'; } else { var d=Math.round((nx[1]-today)/864e5); el.textContent=d===0?(nx[0]+' วันนี้!'):('อีก '+d+' วัน'); if(sub) sub.textContent='สนามถัดไป '+nx[0]+' · '+nx[1].toLocaleDateString('th-TH-u-ca-gregory',{weekday:'short',day:'numeric',month:'short',year:'numeric'}); } }
+    var items=['สมัครแล้ว + เช็กอุปกรณ์บังคับของสนาม','รองเท้าเทรลที่ใช้มาแล้ว ≥50 km','เป้น้ำ + ขวด/ถุงน้ำ ≥1.5 L','เจล/อาหาร ตามที่ซ้อมกินมาแล้ว + สำรอง 1','เกลือแร่ / salt tab','นกหวีด + ผ้าห่มฉุกเฉิน + เสื้อกันฝน','มือถือชาร์จเต็ม + แบตสำรอง','route ในนาฬิกา + นาฬิกาชาร์จเต็ม','ไฟฉายหัว (ถ้าปล่อยตัวมืด)','วาสลีน / เทปกันเสียดสี'];
+    var K='trailmaster_checks', st={};
+    try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+    var box=document.getElementById('tm-list'); if(!box) return;
+    box.innerHTML=items.map(function(t,i){return '<label style="display:block"><input type="checkbox" data-i="'+i+'"'+(st[i]?' checked':'')+'> '+t+'</label>'}).join('');
+    box.addEventListener('change',function(e){var i=e.target.getAttribute('data-i'); if(i===null) return; st[i]=e.target.checked; try{localStorage.setItem(K,JSON.stringify(st))}catch(x){}});
+  })();
+  </script>
 </section>
 <!-- ============= SIDE QUEST: Khao Teen Kai solo challenge ============= -->
 <section class="page" id="page-quest">
