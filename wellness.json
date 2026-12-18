@@ -26960,22 +26960,6 @@
           "value": 20.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.31,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 2.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 99.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 379.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 0.246368408203125,
           "unit": "pai"
@@ -27027,6 +27011,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.31,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 2.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 99.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 379.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 0.0,
@@ -27195,22 +27195,6 @@
           "value": 16.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.36,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 2.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 99.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 329.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 0.4608325958251953,
           "unit": "pai"
@@ -27262,6 +27246,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.36,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 2.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 99.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 329.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 0.0,
@@ -27430,22 +27430,6 @@
           "value": 17.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.17,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 1.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 100.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 340.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 14.893427848815918,
           "unit": "pai"
@@ -27497,6 +27481,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.17,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 340.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 0.0,
@@ -27613,22 +27613,6 @@
           "value": 18.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.0,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 0.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 100.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 374.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 2.684783935546875,
           "unit": "pai"
@@ -27680,6 +27664,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.0,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 0.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 374.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 55.0,
@@ -27848,22 +27848,6 @@
           "value": 17.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.0,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 0.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 100.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 250.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 3.6277084350585938,
           "unit": "pai"
@@ -27915,6 +27899,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.0,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 0.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 250.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 10.0,
@@ -28079,22 +28079,6 @@
           "value": 16.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.0,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 0.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 100.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 331.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 0.04066658020019531,
           "unit": "pai"
@@ -28146,6 +28130,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.0,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 0.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 331.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 19.0,
@@ -28314,22 +28314,6 @@
           "value": 17.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.31,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 2.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 99.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 376.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 0.18877220153808594,
           "unit": "pai"
@@ -28381,6 +28365,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.31,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 2.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 99.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 376.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 0.0,
@@ -28549,22 +28549,6 @@
           "value": 17.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.7,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 4.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 99.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 340.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 0.22882843017578125,
           "unit": "pai"
@@ -28616,6 +28600,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.7,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 4.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 99.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 340.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 0.0,
@@ -28780,22 +28780,6 @@
           "value": 18.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.96,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 5.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 98.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 312.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 0.3899726867675781,
           "unit": "pai"
@@ -28847,6 +28831,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.96,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 5.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 98.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 312.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 0.0,
@@ -28959,22 +28959,6 @@
           "value": 17.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 1.08,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 7.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 98.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 387.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 14.965690612792969,
           "unit": "pai"
@@ -29026,6 +29010,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 1.08,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 7.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 98.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 387.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 2.0,
@@ -29198,22 +29198,6 @@
           "value": 17.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.0,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 0.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 100.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 537.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 1.869649887084961,
           "unit": "pai"
@@ -29265,6 +29249,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.0,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 0.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 537.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 37.0,
@@ -29433,22 +29433,6 @@
           "value": 18.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.17,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 1.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 100.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 334.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 0.2875328063964844,
           "unit": "pai"
@@ -29500,6 +29484,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.17,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 334.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 1.0,
@@ -29668,22 +29668,6 @@
           "value": 17.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.16,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 1.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 100.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 370.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 0.3327598571777344,
           "unit": "pai"
@@ -29735,6 +29719,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.16,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 370.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 0.0,
@@ -29903,22 +29903,6 @@
           "value": 16.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.0,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 0.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 100.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 295.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 0.2168426513671875,
           "unit": "pai"
@@ -29970,6 +29954,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.0,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 0.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 295.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 0.0,
@@ -30138,22 +30138,6 @@
           "value": 17.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.26,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 1.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 99.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 224.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 0.7157039642333984,
           "unit": "pai"
@@ -30205,6 +30189,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.26,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 99.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 224.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 0.0,
@@ -30373,22 +30373,6 @@
           "value": 20.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.2,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 1.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 100.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 289.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 0.6173820495605469,
           "unit": "pai"
@@ -30440,6 +30424,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.2,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 289.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 1.0,
@@ -30604,22 +30604,6 @@
           "value": 21.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.77,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 3.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 98.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 232.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 25.086944580078125,
           "unit": "pai"
@@ -30671,6 +30655,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.77,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 3.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 98.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 232.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 0.0,
@@ -30986,22 +30986,6 @@
           "value": 16.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.19,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 1.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 100.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 310.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 3.6722240447998047,
           "unit": "pai"
@@ -31053,6 +31037,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.19,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 310.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 0.0,
@@ -31221,22 +31221,6 @@
           "value": 17.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.22,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 1.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 100.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 265.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 1.2072315216064453,
           "unit": "pai"
@@ -31288,6 +31272,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.22,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 265.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 9.0,
@@ -31456,22 +31456,6 @@
           "value": 20.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.39,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 2.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 99.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 304.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 6.429574966430664,
           "unit": "pai"
@@ -31523,6 +31507,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.39,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 2.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 99.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 304.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 8.0,
@@ -31691,22 +31691,6 @@
           "value": 21.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.19,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 1.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 100.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 311.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 0.4283409118652344,
           "unit": "pai"
@@ -31758,6 +31742,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.19,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 311.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 24.0,
@@ -31922,22 +31922,6 @@
           "value": 18.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.18,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 1.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 100.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 317.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 0.3838996887207031,
           "unit": "pai"
@@ -31989,6 +31973,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.18,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 317.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 1.0,
@@ -32153,22 +32153,6 @@
           "value": 18.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.36,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 3.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 99.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 496.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 36.338497161865234,
           "unit": "pai"
@@ -32220,6 +32204,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.36,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 3.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 99.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 496.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 1.0,
@@ -32388,22 +32388,6 @@
           "value": 11.0,
           "unit": "%"
         },
-        "spo2_odi": {
-          "value": 0.13,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 1.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 100.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 446.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 0.6038093566894531,
           "unit": "pai"
@@ -32455,6 +32439,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.13,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 446.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 147.0,
@@ -32623,22 +32623,6 @@
           "value": 19.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.48,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 3.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 99.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 371.0,
-          "unit": "min"
-        },
         "pai_daily": {
           "value": 0.174713134765625,
           "unit": "pai"
@@ -32691,6 +32675,22 @@
           "value": 154.0,
           "unit": "bpm"
         },
+        "spo2_odi": {
+          "value": 0.48,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 3.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 99.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 371.0,
+          "unit": "min"
+        },
         "active_minutes": {
           "value": 1.0,
           "unit": "min"
@@ -32737,7 +32737,7 @@
       "date": "2026-12-14",
       "source": "zepp",
       "stress": {
-        "score": 25.0
+        "score": 51.0
       },
       "rhr": {
         "current": 67.0
@@ -32819,7 +32819,7 @@
           "unit": "m"
         },
         "stress": {
-          "value": 25.0,
+          "value": 51.0,
           "unit": "score"
         },
         "stress_min": {
@@ -32827,23 +32827,23 @@
           "unit": "score"
         },
         "stress_max": {
-          "value": 61.0,
+          "value": 84.0,
           "unit": "score"
         },
         "stress_relaxed_pct": {
-          "value": 85.0,
+          "value": 32.0,
           "unit": "%"
         },
         "stress_normal_pct": {
-          "value": 12.0,
+          "value": 20.0,
           "unit": "%"
         },
         "stress_medium_pct": {
-          "value": 3.0,
+          "value": 39.0,
           "unit": "%"
         },
         "stress_high_pct": {
-          "value": 0.0,
+          "value": 9.0,
           "unit": "%"
         },
         "respiratory_rate": {
@@ -32858,32 +32858,16 @@
           "value": 19.0,
           "unit": "brpm"
         },
-        "spo2_odi": {
-          "value": 0.15,
-          "unit": "events/h"
-        },
-        "spo2_odi_events": {
-          "value": 1.0,
-          "unit": "count"
-        },
-        "spo2_night_score": {
-          "value": 100.0,
-          "unit": "score"
-        },
-        "spo2_measured_minutes": {
-          "value": 379.0,
-          "unit": "min"
-        },
         "pai_daily": {
-          "value": 0.15677261352539062,
+          "value": 0.49256134033203125,
           "unit": "pai"
         },
         "pai_low_zone": {
-          "value": 0.038372039794921875,
+          "value": 0.0953826904296875,
           "unit": "pai"
         },
         "pai_medium_zone": {
-          "value": 0.11840057373046875,
+          "value": 0.39717864990234375,
           "unit": "pai"
         },
         "pai_high_zone": {
@@ -32899,15 +32883,15 @@
           "unit": "bpm"
         },
         "pai_total": {
-          "value": 45.94130325317383,
+          "value": 46.27709197998047,
           "unit": "pai"
         },
         "pai_low_zone_minutes": {
-          "value": 3.0,
+          "value": 13.0,
           "unit": "min"
         },
         "pai_medium_zone_minutes": {
-          "value": 1.0,
+          "value": 3.0,
           "unit": "min"
         },
         "pai_high_zone_minutes": {
@@ -32925,6 +32909,22 @@
         "pai_high_zone_lower_hr": {
           "value": 154.0,
           "unit": "bpm"
+        },
+        "spo2_odi": {
+          "value": 0.15,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 379.0,
+          "unit": "min"
         },
         "active_minutes": {
           "value": 0.0,
@@ -32972,7 +32972,7 @@
       "date": "2026-12-15",
       "source": "zepp",
       "stress": {
-        "score": null
+        "score": 46.0
       },
       "rhr": {
         "current": 62.0
@@ -32994,12 +32994,120 @@
           "unit": "steps"
         },
         "active_calories": {
-          "value": 37.0,
+          "value": 241.0,
           "unit": "kcal"
         },
         "distance": {
-          "value": 847.0,
+          "value": 4332.0,
           "unit": "m"
+        },
+        "stress": {
+          "value": 46.0,
+          "unit": "score"
+        },
+        "stress_min": {
+          "value": 14.0,
+          "unit": "score"
+        },
+        "stress_max": {
+          "value": 86.0,
+          "unit": "score"
+        },
+        "stress_relaxed_pct": {
+          "value": 43.0,
+          "unit": "%"
+        },
+        "stress_normal_pct": {
+          "value": 19.0,
+          "unit": "%"
+        },
+        "stress_medium_pct": {
+          "value": 25.0,
+          "unit": "%"
+        },
+        "stress_high_pct": {
+          "value": 13.0,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 13.2,
+          "unit": "brpm"
+        },
+        "respiratory_rate_min": {
+          "value": 10.0,
+          "unit": "brpm"
+        },
+        "respiratory_rate_max": {
+          "value": 16.0,
+          "unit": "brpm"
+        },
+        "spo2_odi": {
+          "value": 0.17,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 340.0,
+          "unit": "min"
+        },
+        "pai_daily": {
+          "value": 0.9488983154296875,
+          "unit": "pai"
+        },
+        "pai_low_zone": {
+          "value": 0.3974761962890625,
+          "unit": "pai"
+        },
+        "pai_medium_zone": {
+          "value": 0.551422119140625,
+          "unit": "pai"
+        },
+        "pai_high_zone": {
+          "value": 0.0,
+          "unit": "pai"
+        },
+        "device_max_hr": {
+          "value": 193.0,
+          "unit": "bpm"
+        },
+        "device_resting_hr": {
+          "value": 61.0,
+          "unit": "bpm"
+        },
+        "pai_total": {
+          "value": 40.9813346862793,
+          "unit": "pai"
+        },
+        "pai_low_zone_minutes": {
+          "value": 27.0,
+          "unit": "min"
+        },
+        "pai_medium_zone_minutes": {
+          "value": 5.0,
+          "unit": "min"
+        },
+        "pai_high_zone_minutes": {
+          "value": 0.0,
+          "unit": "min"
+        },
+        "pai_low_zone_lower_hr": {
+          "value": 101.0,
+          "unit": "bpm"
+        },
+        "pai_medium_zone_lower_hr": {
+          "value": 116.0,
+          "unit": "bpm"
+        },
+        "pai_high_zone_lower_hr": {
+          "value": 154.0,
+          "unit": "bpm"
         },
         "active_minutes": {
           "value": 1.0,
@@ -33040,6 +33148,315 @@
         "physical_charge": {
           "value": 85.9419937133789,
           "unit": "score"
+        }
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "source": "zepp",
+      "stress": {
+        "score": 50.0
+      },
+      "rhr": {
+        "current": 63.0
+      },
+      "steps": {
+        "count": 5164.0
+      },
+      "metrics": {
+        "resting_hr": {
+          "value": 63.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 5164.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 198.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 3560.0,
+          "unit": "m"
+        },
+        "stress": {
+          "value": 50.0,
+          "unit": "score"
+        },
+        "stress_min": {
+          "value": 13.0,
+          "unit": "score"
+        },
+        "stress_max": {
+          "value": 86.0,
+          "unit": "score"
+        },
+        "stress_relaxed_pct": {
+          "value": 34.0,
+          "unit": "%"
+        },
+        "stress_normal_pct": {
+          "value": 23.0,
+          "unit": "%"
+        },
+        "stress_medium_pct": {
+          "value": 33.0,
+          "unit": "%"
+        },
+        "stress_high_pct": {
+          "value": 10.0,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 13.2,
+          "unit": "brpm"
+        },
+        "respiratory_rate_min": {
+          "value": 8.0,
+          "unit": "brpm"
+        },
+        "respiratory_rate_max": {
+          "value": 17.0,
+          "unit": "brpm"
+        },
+        "spo2_odi": {
+          "value": 0.15,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 1.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 100.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 381.0,
+          "unit": "min"
+        },
+        "pai_daily": {
+          "value": 0.5383834838867188,
+          "unit": "pai"
+        },
+        "pai_low_zone": {
+          "value": 0.24417495727539062,
+          "unit": "pai"
+        },
+        "pai_medium_zone": {
+          "value": 0.2942085266113281,
+          "unit": "pai"
+        },
+        "pai_high_zone": {
+          "value": 0.0,
+          "unit": "pai"
+        },
+        "device_max_hr": {
+          "value": 193.0,
+          "unit": "bpm"
+        },
+        "device_resting_hr": {
+          "value": 62.0,
+          "unit": "bpm"
+        },
+        "pai_total": {
+          "value": 41.096046447753906,
+          "unit": "pai"
+        },
+        "pai_low_zone_minutes": {
+          "value": 25.0,
+          "unit": "min"
+        },
+        "pai_medium_zone_minutes": {
+          "value": 3.0,
+          "unit": "min"
+        },
+        "pai_high_zone_minutes": {
+          "value": 0.0,
+          "unit": "min"
+        },
+        "pai_low_zone_lower_hr": {
+          "value": 101.0,
+          "unit": "bpm"
+        },
+        "pai_medium_zone_lower_hr": {
+          "value": 116.0,
+          "unit": "bpm"
+        },
+        "pai_high_zone_lower_hr": {
+          "value": 154.0,
+          "unit": "bpm"
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "source": "zepp",
+      "stress": {
+        "score": 36.0
+      },
+      "rhr": {
+        "current": 63.0
+      },
+      "steps": {
+        "count": 6898.0
+      },
+      "metrics": {
+        "resting_hr": {
+          "value": 63.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 6898.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 266.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 4709.0,
+          "unit": "m"
+        },
+        "stress": {
+          "value": 36.0,
+          "unit": "score"
+        },
+        "stress_min": {
+          "value": 11.0,
+          "unit": "score"
+        },
+        "stress_max": {
+          "value": 77.0,
+          "unit": "score"
+        },
+        "stress_relaxed_pct": {
+          "value": 63.0,
+          "unit": "%"
+        },
+        "stress_normal_pct": {
+          "value": 18.0,
+          "unit": "%"
+        },
+        "stress_medium_pct": {
+          "value": 19.0,
+          "unit": "%"
+        },
+        "stress_high_pct": {
+          "value": 0.0,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 13.7,
+          "unit": "brpm"
+        },
+        "respiratory_rate_min": {
+          "value": 11.0,
+          "unit": "brpm"
+        },
+        "respiratory_rate_max": {
+          "value": 17.0,
+          "unit": "brpm"
+        },
+        "spo2_odi": {
+          "value": 0.68,
+          "unit": "events/h"
+        },
+        "spo2_odi_events": {
+          "value": 3.0,
+          "unit": "count"
+        },
+        "spo2_night_score": {
+          "value": 99.0,
+          "unit": "score"
+        },
+        "spo2_measured_minutes": {
+          "value": 262.0,
+          "unit": "min"
+        },
+        "pai_daily": {
+          "value": 0.062286376953125,
+          "unit": "pai"
+        },
+        "pai_low_zone": {
+          "value": 0.01633453369140625,
+          "unit": "pai"
+        },
+        "pai_medium_zone": {
+          "value": 0.04595184326171875,
+          "unit": "pai"
+        },
+        "pai_high_zone": {
+          "value": 0.0,
+          "unit": "pai"
+        },
+        "device_max_hr": {
+          "value": 193.0,
+          "unit": "bpm"
+        },
+        "device_resting_hr": {
+          "value": 62.0,
+          "unit": "bpm"
+        },
+        "pai_total": {
+          "value": 40.77904510498047,
+          "unit": "pai"
+        },
+        "pai_low_zone_minutes": {
+          "value": 1.0,
+          "unit": "min"
+        },
+        "pai_medium_zone_minutes": {
+          "value": 0.0,
+          "unit": "min"
+        },
+        "pai_high_zone_minutes": {
+          "value": 0.0,
+          "unit": "min"
+        },
+        "pai_low_zone_lower_hr": {
+          "value": 101.0,
+          "unit": "bpm"
+        },
+        "pai_medium_zone_lower_hr": {
+          "value": 116.0,
+          "unit": "bpm"
+        },
+        "pai_high_zone_lower_hr": {
+          "value": 154.0,
+          "unit": "bpm"
+        }
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "source": "zepp",
+      "stress": {
+        "score": null
+      },
+      "rhr": {
+        "current": 62.0
+      },
+      "steps": {
+        "count": 902.0
+      },
+      "metrics": {
+        "resting_hr": {
+          "value": 62.0,
+          "unit": "bpm"
+        },
+        "steps": {
+          "value": 902.0,
+          "unit": "steps"
+        },
+        "active_calories": {
+          "value": 40.0,
+          "unit": "kcal"
+        },
+        "distance": {
+          "value": 603.0,
+          "unit": "m"
         }
       }
     }
